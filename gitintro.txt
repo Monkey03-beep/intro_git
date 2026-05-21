@@ -1,2 +1,4 @@
 初めてのGitです。
 基本的なワークフローを勉強します。
+git add 
+git commit
